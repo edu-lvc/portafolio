@@ -1,0 +1,10 @@
+{
+  // AWS Amplify (current generation). Supported path for this project:
+  // Next.js 16.2+ needs the official adapter.
+  "name": "eduardo-felipe-jurado",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npx --yes @aws-amplifygen3/adapter-nextjs",
+    "output_directory": ".amplify"
+  }
+}
